@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Generative Augmentation in Sparse Data Regimes: A Controlled Factorial Study in Low-Resource Chinese Character Classification"
+title: "Generative Augmentation in Sparse Data Regimes: A Controlled Factorial Study in Chinese Character Classification"
 date: 2026-06-12
 categories: [generative-ai, research]
 tags: [WGAN, data-augmentation, CNN, Chinese-MNIST]
