@@ -1,4 +1,9 @@
 ---
+toc: true
+toc_sticky: true
+header:
+  image: /assets/images/generative-augmentation-header.png
+  teaser: /assets/images/generative-augmentation-teaser.png
 layout: single
 title: "Generative Augmentation in Sparse Data Regimes: A Controlled Factorial Study in Chinese Character Classification"
 date: 2026-06-12
@@ -172,7 +177,7 @@ Two caveats keep it modest. The effect, about a third of a percentage point, is 
 
 ## The work
 
-- [Research Paper (PDF)](/assets/papers/Catanzarite_ResearchProject_FinalPaper_v15.pdf)
+- [Research Paper (PDF)](/assets/papers/Catanzarite_ResearchProject_FinalPaper_v16.pdf)
 - [Jupyter Notebook](/assets/notebooks/Catanzarite_ResearchProject_rev13_FINAL.html)
 - [Pooled-analysis notebook](/assets/notebooks/filter_pooled_analysis.html)
 - **Course:** EN.705.603 Introduction to Generative AI, Johns Hopkins University, Spring 2026
